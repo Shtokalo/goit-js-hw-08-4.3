@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лінійне завантаження зображень</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Приклад лінійного (lazy) завантаження зображень</h1>
+    <p>Прокрутіть сторінку вниз, щоб побачити, як зображення підвантажуються лише коли вони стають видимими.</p>
+
+    <button id="loadBtn">Завантажити зображення вручну</button>
+
+    <div class="image-container">
+        <img data-src="https://picsum.photos/800/400?random=1" alt="Lazy Image 1">
+        <img data-src="https://picsum.photos/800/400?random=2" alt="Lazy Image 2">
+        <img data-src="https://picsum.photos/800/400?random=3" alt="Lazy Image 3">
+        <img data-src="https://picsum.photos/800/400?random=4" alt="Lazy Image 4">
+        <img data-src="https://picsum.photos/800/400?random=5" alt="Lazy Image 5">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
